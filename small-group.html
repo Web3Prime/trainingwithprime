@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Small Group Coaching · Training with Prime</title>
+<meta name="description" content="Small group coaching in Hendon Central, London. Four people per group, two coached sessions a week, starting the week of 4 January 2027.">
+<meta property="og:title" content="Small Group Coaching · Training with Prime">
+<meta property="og:description" content="Four people per group, two coached sessions a week. Starts the week of 4 January 2027 in Hendon Central.">
+<meta property="og:image" content="https://trainingwithprime.com/media/event-crawl.jpg">
+<link rel="icon" type="image/png" href="media/logo-white.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  --black: #0a0a0a; --ink: #141414; --white: #fff; --paper: #f3f3f1;
+  --mute-on-dark: #9a9a96; --mute-on-light: #5e5e5a;
+  --line-dark: #2b2b2a; --line-light: #d9d9d5;
+  --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "Manrope", "Helvetica Neue", Arial, sans-serif;
+  --gutter-l: max(20px, env(safe-area-inset-left, 0px));
+  --gutter-r: max(20px, env(safe-area-inset-right, 0px));
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--white); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .01em; line-height: .95; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.wrap { max-width: 1200px; margin: 0 auto; padding-left: var(--gutter-l); padding-right: var(--gutter-r); }
+.band { padding-block: clamp(64px, 9vw, 120px); }
+.dark { background: var(--black); color: var(--white); }
+.paper { background: var(--paper); }
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--mute-on-light); }
+.dark .eyebrow { color: var(--mute-on-dark); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-weight: 700; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; padding: 16px 28px; border: 1.5px solid currentColor; background: transparent; color: inherit; cursor: pointer; transition: background .2s, color .2s; }
+.btn.solid-light { background: var(--white); color: var(--black); border-color: var(--white); }
+.btn.solid-light:hover { background: transparent; color: var(--white); }
+.btn.ghost:hover { background: var(--white); color: var(--black); }
+
+/* Nav */
+.nav { position: sticky; top: 0; z-index: 50; background: var(--black); color: var(--white); border-bottom: 1px solid var(--line-dark); }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 72px; }
+.logo-img { height: 50px; width: auto; display: block; }
+.back { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; color: var(--mute-on-dark); }
+.back:hover { color: var(--white); }
+.nav-right { display: flex; align-items: center; gap: 28px; }
+.nav .btn { padding: 11px 18px; font-size: 12px; }
+@media (max-width: 560px) { .back { display: none; } }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; background: var(--black); color: var(--white); }
+.hero-media { position: absolute; inset: 0; margin: 0; }
+.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: center 55%; filter: grayscale(1) contrast(1.06); display: block; }
+.hero-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,10,.92) 0%, rgba(10,10,10,.75) 45%, rgba(10,10,10,.35) 100%); }
+.hero-copy { position: relative; display: grid; gap: 26px; padding-block: clamp(88px, 12vw, 160px); }
+.hero-copy > * { max-width: 760px; }
+.hero .eyebrow { color: #c9c9c5; }
+.hero h1 { font-size: clamp(60px, 9vw, 124px); }
+.hero h1 em { font-style: normal; display: block; -webkit-text-stroke: 1.5px var(--white); color: transparent; }
+.hero-sub { font-family: var(--display); font-weight: 600; font-size: clamp(24px, 3vw, 34px); text-transform: uppercase; line-height: 1.05; }
+.start-line { display: inline-block; justify-self: start; border: 1px solid #4a4a48; padding: 10px 14px; font-size: 14px; letter-spacing: .04em; color: #c9c9c5; }
+.start-line strong { color: var(--white); }
+.hero-copy .hero-lede { font-size: 18px; color: #c9c9c5; max-width: 52ch; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* Key facts */
+.facts { background: var(--white); border-bottom: 1px solid var(--line-light); }
+.facts-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+.fact { padding: 28px 24px; border-left: 1px solid var(--line-light); display: grid; gap: 4px; }
+.fact:first-child { border-left: 0; padding-left: 0; }
+.fact-num { font-family: var(--display); font-size: 44px; font-weight: 700; line-height: 1; text-transform: uppercase; }
+.fact-label { font-size: 13px; color: var(--mute-on-light); }
+@media (max-width: 760px) {
+  .facts-grid { grid-template-columns: 1fr 1fr; }
+  .fact { padding: 22px 16px; }
+  .fact:nth-child(odd) { border-left: 0; padding-left: 0; }
+  .fact:nth-child(n+3) { border-top: 1px solid var(--line-light); }
+}
+
+/* Included */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
+.split h2 { font-size: clamp(44px, 6vw, 76px); }
+.split-head { display: grid; gap: 16px; }
+.list { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--ink); }
+.list li { display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid var(--line-light); font-size: 18px; }
+.list .n { font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: .14em; color: var(--mute-on-light); }
+@media (max-width: 760px) { .split { grid-template-columns: 1fr; } }
+
+/* How it works */
+.timeline { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line-dark); }
+.t-step { padding: 32px 28px 8px 0; display: grid; gap: 14px; align-content: start; }
+.t-step + .t-step { padding-left: 28px; border-left: 1px solid var(--line-dark); }
+.t-step .k { font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: .14em; color: var(--mute-on-dark); text-transform: uppercase; }
+.t-step h3 { font-size: 34px; }
+.t-step p { color: var(--mute-on-dark); font-size: 15px; }
+.section-head { display: grid; gap: 16px; max-width: 720px; margin-bottom: clamp(36px, 5vw, 56px); }
+.section-head h2 { font-size: clamp(40px, 6vw, 72px); }
+.section-head p { font-size: 17px; color: var(--mute-on-dark); max-width: 60ch; }
+@media (max-width: 820px) {
+  .timeline { grid-template-columns: 1fr; }
+  .t-step, .t-step + .t-step { padding: 28px 0 20px; border-left: 0; }
+  .t-step + .t-step { border-top: 1px solid var(--line-dark); }
+}
+
+
+/* Pricing */
+.prices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.price { border: 1px solid var(--line-light); background: var(--white); padding: 32px 28px; display: grid; gap: 14px; align-content: start; }
+.price .k { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--mute-on-light); }
+.price .amt { font-family: var(--display); font-weight: 700; font-size: 72px; line-height: .9; }
+.price .per { font-size: 15px; color: var(--mute-on-light); }
+.price ul { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 8px; font-size: 14px; }
+.price li { display: flex; gap: 10px; align-items: baseline; }
+.price li::before { content: ""; width: 10px; height: 1.5px; background: currentColor; flex: none; transform: translateY(-4px); }
+.price.offer { background: var(--black); color: var(--white); border-color: var(--black); }
+.price.offer .k, .price.offer .per { color: var(--mute-on-dark); }
+.badge { justify-self: start; background: var(--white); color: var(--black); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; padding: 6px 10px; }
+.price-note { margin-top: 24px; font-size: 14px; color: var(--mute-on-light); }
+@media (max-width: 900px) { .prices { grid-template-columns: 1fr; max-width: 520px; } }
+
+/* Location + CTA */
+.where { display: grid; grid-template-columns: 1fr; gap: clamp(32px, 6vw, 88px); align-items: stretch; }
+.photo { margin: 0; overflow: hidden; background: var(--black); }
+.photo img { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(1) contrast(1.06); transition: filter .5s ease, transform .8s ease; }
+@media (hover: hover) { .photo:hover img { filter: grayscale(0) contrast(1); transform: scale(1.03); } }
+.where .photo { aspect-ratio: 4 / 3; }
+.where-copy { display: grid; gap: 22px; align-content: center; }
+.where-copy h2 { font-size: clamp(44px, 6vw, 72px); }
+.addr { display: grid; gap: 4px; padding-top: 20px; border-top: 1.5px solid var(--ink); }
+.addr .k { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--mute-on-light); }
+.addr .v { font-size: 19px; font-weight: 600; }
+.addr a { font-size: 14px; color: var(--mute-on-light); }
+.map { aspect-ratio: 16 / 9; border: 1px solid var(--line-light); background: #e6e6e3; overflow: hidden; }
+.map iframe { width: 100%; height: 100%; border: 0; display: block; filter: grayscale(1) contrast(1.05); }
+@media (max-width: 820px) { .where { grid-template-columns: 1fr; } }
+
+.cta { text-align: left; }
+.cta .wrap { display: grid; gap: 24px; justify-items: start; }
+.cta h2 { font-size: clamp(52px, 8vw, 104px); }
+.cta h2 em { font-style: normal; -webkit-text-stroke: 1.5px var(--white); color: transparent; }
+.cta p { color: #c9c9c5; font-size: 18px; max-width: 52ch; }
+.cta .keyword { color: var(--white); font-weight: 700; letter-spacing: .08em; }
+
+footer { background: var(--black); color: var(--mute-on-dark); border-top: 1px solid var(--line-dark); padding-block: 32px; font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; align-items: center; }
+footer a { text-decoration: none; }
+footer a:hover { color: var(--white); }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" aria-label="Training with Prime home"><img class="logo-img" src="media/logo-white.png" alt="Training with Prime" width="600" height="484"></a>
+    <div class="nav-right">
+      <a class="back" href="index.html#coaching">← All coaching</a>
+      <a class="btn solid-light" href="https://www.instagram.com/trainingwithprime/" target="_blank" rel="noopener">Message me</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <figure class="hero-media"><img src="media/event-crawl.jpg" alt=""></figure>
+    <div class="wrap hero-copy">
+      <span class="eyebrow">Training with Prime · January 2027</span>
+      <h1>Small group <em>coaching</em></h1>
+      <p class="hero-sub">Four people per group. Eight weeks to see your progress.</p>
+      <p class="start-line"><strong>Starts week of 4 January 2027</strong> · Session times to be confirmed</p>
+      <p class="hero-lede">Get stronger, move better and build your fitness with two coached sessions a week. With only four people per group, you'll get individual feedback on your technique and train alongside people who'll push you on.</p>
+      <div class="hero-ctas">
+        <a class="btn solid-light" href="#join">I'm interested</a>
+        <a class="btn ghost" href="#how">How it works</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts">
+    <div class="wrap facts-grid">
+      <div class="fact"><span class="fact-num">4</span><span class="fact-label">People per group</span></div>
+      <div class="fact"><span class="fact-num">2×</span><span class="fact-label">Coached sessions a week</span></div>
+      <div class="fact"><span class="fact-num">60 min</span><span class="fact-label">Per session</span></div>
+      <div class="fact"><span class="fact-num">8 weeks</span><span class="fact-label">Per programme block</span></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap split">
+      <div class="split-head">
+        <span class="eyebrow">What's included</span>
+        <h2>Everything you need for eight weeks.</h2>
+      </div>
+      <ul class="list">
+        <li><span class="n">01</span><span>Two 60-minute coached sessions each week</span></li>
+        <li><span class="n">02</span><span>A structured programme covering strength, movement and conditioning</span></li>
+        <li><span class="n">03</span><span>A starting assessment and a week-eight retest so you can see what's changed</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band dark" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2>One eight-week block.</h2>
+        <p>The programme runs for eight weeks, with a minimum commitment of four.</p>
+      </div>
+      <div class="timeline">
+        <div class="t-step"><span class="k">Weeks 1–4</span><h3>Commit</h3><p>Start with your assessment and train twice a week. Four weeks is the minimum commitment.</p></div>
+        <div class="t-step"><span class="k">Week 4</span><h3>Choose</h3><p>Once you've completed four weeks, you can choose to stop or finish the block.</p></div>
+        <div class="t-step"><span class="k">Week 8 +</span><h3>Retest &amp; go again</h3><p>Retest to see what's changed. If you stay on after week eight, you'll start a new programme.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="pricing">
+    <div class="wrap">
+      <div class="split-head" style="margin-bottom: clamp(36px, 5vw, 56px); max-width: 720px;">
+        <span class="eyebrow">Pricing</span>
+        <h2 style="font-size: clamp(44px, 6vw, 76px);">Choose your block</h2>
+      </div>
+      <div class="prices">
+        <article class="price offer">
+          <span class="badge">Pre-January offer</span>
+          <span class="k">First 4 weeks</span>
+          <span class="amt">£160</span>
+          <span class="per">8 sessions · £20 per session</span>
+          <ul><li>Book by 31 December 2026</li><li>Starting assessment included</li></ul>
+        </article>
+        <article class="price">
+          <span class="k">4 weeks</span>
+          <span class="amt">£180</span>
+          <span class="per">8 sessions · £22.50 per session</span>
+          <ul><li>Minimum commitment</li><li>Starting assessment included</li></ul>
+        </article>
+        <article class="price">
+          <span class="k">Full 8-week block</span>
+          <span class="amt">£340</span>
+          <span class="per">16 sessions · save £20</span>
+          <ul><li>Starting assessment and week-eight retest</li><li>Paid upfront</li></ul>
+        </article>
+      </div>
+      <p class="price-note">The pre-January offer ends 31 December 2026.</p>
+    </div>
+  </section>
+
+  <section class="band paper">
+    <div class="wrap where">
+      <div class="where-copy" style="max-width:720px">
+        <span class="eyebrow">Location</span>
+        <h2>Hendon Central</h2>
+        <div class="addr">
+          <span class="k">Address</span>
+          <span class="v">21 Watford Way, London NW4 3JH</span>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=21+Watford+Way+London+NW4+3JH" target="_blank" rel="noopener">Open in Google Maps →</a>
+        </div>
+        <div class="map"><iframe src="https://www.google.com/maps?q=21+Watford+Way,+London+NW4+3JH&amp;z=16&amp;output=embed" title="Map showing 21 Watford Way, London NW4 3JH" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark cta" id="join">
+    <div class="wrap">
+      <span class="eyebrow">Starts week of 4 January 2027 · Times TBC</span>
+      <h2>Interested? <em>Let's talk.</em></h2>
+      <p>Message me <span class="keyword">“SMALL GROUP”</span> for the January details.</p>
+      <a class="btn solid-light" href="https://www.instagram.com/trainingwithprime/" target="_blank" rel="noopener">Message me on Instagram</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="index.html">← Back to Training with Prime</a>
+    <span>© 2026 Training with Prime</span>
+  </div>
+</footer>
+
+</body>
+</html>
