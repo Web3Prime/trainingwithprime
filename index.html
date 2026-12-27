@@ -76,6 +76,11 @@ p { margin: 0; }
 .foot-logo { height: 72px; width: auto; display: block; }
 .logo-mark { width: 40px; height: 40px; display: grid; place-items: center; border: 1.5px solid var(--white); font-family: var(--display); font-weight: 700; font-size: 22px; }
 .logo-word { font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: .14em; text-transform: uppercase; line-height: 1; }
+.promo { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px 12px; padding: 9px max(16px, env(safe-area-inset-right, 0px)) 9px max(16px, env(safe-area-inset-left, 0px)); background: var(--white); color: var(--black); text-decoration: none; font-size: 13px; font-weight: 600; text-align: center; }
+.promo-tag { background: var(--black); color: var(--white); font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding: 3px 8px; }
+@media (max-width: 560px) { .promo-long { display: none; } }
+.promo-go { text-decoration: underline; text-underline-offset: 3px; }
+.promo:hover .promo-go { text-decoration-thickness: 2px; }
 .nav-links { display: flex; gap: 32px; list-style: none; margin: 0; padding: 0; }
 .nav-links a { text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--mute-on-dark); transition: color .2s; }
 .nav-links a:hover { color: var(--white); }
@@ -322,6 +327,7 @@ footer a:hover { color: var(--white); }
 </head>
 <body>
 <header class="nav">
+  <a class="promo" href="small-group.html"><span class="promo-tag">New</span> Small group coaching<span class="promo-long"> · Starts 4 January in Hendon</span> <span class="promo-go">Book now →</span></a>
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Training with Prime — home">
       <img class="logo-img" src="media/logo-white.png" alt="Training with Prime" width="600" height="484">
