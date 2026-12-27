@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Small Group Coaching · Training with Prime</title>
-<meta name="description" content="Small group coaching in Hendon Central, London. Four people per group, two coached sessions a week, starting the week of 4 January 2027.">
+<meta name="description" content="Small group coaching in Hendon Central, London. Four people per group, two coached sessions a week, starting Monday 4 January 2027.">
 <meta property="og:title" content="Small Group Coaching · Training with Prime">
-<meta property="og:description" content="Four people per group, two coached sessions a week. Starts the week of 4 January 2027 in Hendon Central.">
+<meta property="og:description" content="Four people per group, two coached sessions a week. Starts Monday 4 January 2027 in Hendon Central.">
 <meta property="og:image" content="https://trainingwithprime.com/media/event-crawl.jpg">
 <link rel="icon" type="image/png" href="media/logo-white.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -122,6 +122,17 @@ p { margin: 0; }
 .price-note { margin-top: 24px; font-size: 14px; color: var(--mute-on-light); }
 @media (max-width: 900px) { .prices { grid-template-columns: 1fr; max-width: 520px; } }
 
+/* Session times */
+.times { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.slot { border: 1px solid var(--line-light); background: var(--white); padding: 32px 28px; display: grid; gap: 10px; }
+.slot .k { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--mute-on-light); }
+.slot h3 { font-size: clamp(44px, 6vw, 64px); }
+.slot p { font-size: 15px; color: var(--mute-on-light); }
+.price .btn { justify-self: start; margin-top: 8px; padding: 13px 20px; font-size: 12px; }
+.price .btn.solid-dark { background: var(--black); color: var(--white); border-color: var(--black); }
+.price .btn.solid-dark:hover { background: transparent; color: var(--black); }
+@media (max-width: 760px) { .times { grid-template-columns: 1fr; } }
+
 /* Location + CTA */
 .where { display: grid; grid-template-columns: 1fr; gap: clamp(32px, 6vw, 88px); align-items: stretch; }
 .photo { margin: 0; overflow: hidden; background: var(--black); }
@@ -170,7 +181,7 @@ footer a:hover { color: var(--white); }
       <span class="eyebrow">Training with Prime · January 2027</span>
       <h1>Small group <em>coaching</em></h1>
       <p class="hero-sub">Four people per group. Eight weeks to see your progress.</p>
-      <p class="start-line"><strong>Starts week of 4 January 2027</strong> · Session times to be confirmed</p>
+      <p class="start-line"><strong>Starts Monday 4 January 2027</strong> · Planned times: Mondays and Thursdays, 6–7am or 9–10am</p>
       <p class="hero-lede">Get stronger, move better and build your fitness with two coached sessions a week. With only four people per group, you'll get individual feedback on your technique and train alongside people who'll push you on.</p>
       <div class="hero-ctas">
         <a class="btn solid-light" href="#join">I'm interested</a>
@@ -217,6 +228,20 @@ footer a:hover { color: var(--white); }
     </div>
   </section>
 
+  <section class="band paper" id="times">
+    <div class="wrap">
+      <div class="split-head" style="margin-bottom: clamp(36px, 5vw, 56px); max-width: 720px;">
+        <span class="eyebrow">Session times</span>
+        <h2 style="font-size: clamp(44px, 6vw, 76px);">Mondays and Thursdays</h2>
+      </div>
+      <div class="times">
+        <div class="slot"><span class="k">Early group</span><h3>6–7am</h3><p>Four places. Monday 4 January to Thursday 25 February.</p></div>
+        <div class="slot"><span class="k">Morning group</span><h3>9–10am</h3><p>Four places. Monday 4 January to Thursday 25 February.</p></div>
+      </div>
+      <p class="price-note">These are the planned times. I'm finalising them with the venue and will confirm yours before you pay anything.</p>
+    </div>
+  </section>
+
   <section class="band" id="pricing">
     <div class="wrap">
       <div class="split-head" style="margin-bottom: clamp(36px, 5vw, 56px); max-width: 720px;">
@@ -230,18 +255,21 @@ footer a:hover { color: var(--white); }
           <span class="amt">£160</span>
           <span class="per">8 sessions · £20 per session</span>
           <ul><li>Book by 31 December 2026</li><li>Starting assessment included</li></ul>
+          <a class="btn solid-light" href="https://www.instagram.com/trainingwithprime/" target="_blank" rel="noopener">Message to reserve</a>
         </article>
         <article class="price">
           <span class="k">4 weeks</span>
           <span class="amt">£180</span>
           <span class="per">8 sessions · £22.50 per session</span>
           <ul><li>Minimum commitment</li><li>Starting assessment included</li></ul>
+          <a class="btn solid-dark" href="https://www.instagram.com/trainingwithprime/" target="_blank" rel="noopener">Message to reserve</a>
         </article>
         <article class="price">
           <span class="k">Full 8-week block</span>
           <span class="amt">£340</span>
           <span class="per">16 sessions · save £20</span>
           <ul><li>Starting assessment and week-eight retest</li><li>Paid upfront</li></ul>
+          <a class="btn solid-dark" href="https://www.instagram.com/trainingwithprime/" target="_blank" rel="noopener">Message to reserve</a>
         </article>
       </div>
       <p class="price-note">The pre-January offer ends 31 December 2026.</p>
@@ -265,9 +293,9 @@ footer a:hover { color: var(--white); }
 
   <section class="band dark cta" id="join">
     <div class="wrap">
-      <span class="eyebrow">Starts week of 4 January 2027 · Times TBC</span>
+      <span class="eyebrow">Starts Monday 4 January 2027</span>
       <h2>Interested? <em>Let's talk.</em></h2>
-      <p>Message me <span class="keyword">“SMALL GROUP”</span> for the January details.</p>
+      <p>Message me <span class="keyword">“SMALL GROUP”</span> with the time you'd like, 6am or 9am, and I'll hold you a place.</p>
       <a class="btn solid-light" href="https://www.instagram.com/trainingwithprime/" target="_blank" rel="noopener">Message me on Instagram</a>
     </div>
   </section>
