@@ -131,6 +131,10 @@ p { margin: 0; }
 .price .btn { justify-self: start; margin-top: 8px; padding: 13px 20px; font-size: 12px; }
 .price .btn.solid-dark { background: var(--black); color: var(--white); border-color: var(--black); }
 .price .btn.solid-dark:hover { background: transparent; color: var(--black); }
+.price .book { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.price .book .btn { margin-top: 0; }
+.price-note a { color: var(--ink); }
+.legal { font-size: 13px; }
 @media (max-width: 760px) { .times { grid-template-columns: 1fr; } }
 
 /* Location + CTA */
@@ -254,24 +258,24 @@ footer a:hover { color: var(--white); }
           <span class="amt">£160</span>
           <span class="per">8 sessions · £20 per session</span>
           <ul><li>Book by 31 December 2026</li><li>Starting assessment included</li></ul>
-          <a class="btn solid-light" href="https://www.instagram.com/trainingwithprime/" target="_blank" rel="noopener">Message to reserve</a>
+          <div class="book"><a class="btn solid-light" href="https://book.stripe.com/dRm5kFbnD149a6ucmsawo00" target="_blank" rel="noopener">Book 6am</a><a class="btn solid-light" href="https://book.stripe.com/bJe9AV3Vb0052E2aekawo01" target="_blank" rel="noopener">Book 9am</a></div>
         </article>
         <article class="price">
           <span class="k">4 weeks</span>
           <span class="amt">£180</span>
           <span class="per">8 sessions · £22.50 per session</span>
           <ul><li>Minimum commitment</li><li>Starting assessment included</li></ul>
-          <a class="btn solid-dark" href="https://www.instagram.com/trainingwithprime/" target="_blank" rel="noopener">Message to reserve</a>
+          <div class="book"><a class="btn solid-dark" href="https://book.stripe.com/8x2dRb1N3bIN4Ma86cawo02" target="_blank" rel="noopener">Book 6am</a><a class="btn solid-dark" href="https://book.stripe.com/4gM9AVcrH28d4Ma86cawo03" target="_blank" rel="noopener">Book 9am</a></div>
         </article>
         <article class="price">
           <span class="k">Full 8-week block</span>
           <span class="amt">£340</span>
           <span class="per">16 sessions · save £20</span>
           <ul><li>Starting assessment and week-eight retest</li><li>Paid upfront</li></ul>
-          <a class="btn solid-dark" href="https://www.instagram.com/trainingwithprime/" target="_blank" rel="noopener">Message to reserve</a>
+          <div class="book"><a class="btn solid-dark" href="https://book.stripe.com/7sYaEZ2R7fZ3a6u9agawo04" target="_blank" rel="noopener">Book 6am</a><a class="btn solid-dark" href="https://book.stripe.com/9B6fZj63j005guS86cawo05" target="_blank" rel="noopener">Book 9am</a></div>
         </article>
       </div>
-      <p class="price-note">The pre-January offer ends 31 December 2026.</p>
+      <p class="price-note">The pre-January offer ends 31 December 2026. Pay securely by card, Apple Pay or Google Pay. No VAT is charged. By booking you agree to the <a href="small-group-terms.html">small group terms</a>.</p>
     </div>
   </section>
 
@@ -294,7 +298,7 @@ footer a:hover { color: var(--white); }
     <div class="wrap">
       <span class="eyebrow">Starts Monday 4 January 2027</span>
       <h2>Interested? <em>Let's talk.</em></h2>
-      <p>Message me <span class="keyword">“SMALL GROUP”</span> with the time you'd like, 6am or 9am, and I'll hold you a place.</p>
+      <p>Book your place in the <a href="#pricing" style="color:var(--white)">pricing section</a>, or message me <span class="keyword">“SMALL GROUP”</span> with any questions first.</p>
       <a class="btn solid-light" href="https://www.instagram.com/trainingwithprime/" target="_blank" rel="noopener">Message me on Instagram</a>
     </div>
   </section>
@@ -303,6 +307,7 @@ footer a:hover { color: var(--white); }
 <footer>
   <div class="wrap">
     <a href="index.html">← Back to Training with Prime</a>
+    <span class="legal">Rohan Scott, trading as Training with Prime · 21 Watford Way, London NW4 3JH · trainingwithprime@gmail.com · <a href="small-group-terms.html">Terms</a></span>
     <span>© 2026 Training with Prime</span>
   </div>
 </footer>
