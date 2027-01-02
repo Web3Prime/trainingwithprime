@@ -108,7 +108,7 @@ p { margin: 0; }
 
 
 /* Pricing */
-.prices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.prices { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .price { border: 1px solid var(--line-light); background: var(--white); padding: 32px 28px; display: grid; gap: 14px; align-content: start; }
 .price .k { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--mute-on-light); }
 .price .amt { font-family: var(--display); font-weight: 700; font-size: 72px; line-height: .9; }
@@ -116,9 +116,6 @@ p { margin: 0; }
 .price ul { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 8px; font-size: 14px; }
 .price li { display: flex; gap: 10px; align-items: baseline; }
 .price li::before { content: ""; width: 10px; height: 1.5px; background: currentColor; flex: none; transform: translateY(-4px); }
-.price.offer { background: var(--black); color: var(--white); border-color: var(--black); }
-.price.offer .k, .price.offer .per { color: var(--mute-on-dark); }
-.badge { justify-self: start; background: var(--white); color: var(--black); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; padding: 6px 10px; }
 .price-note { margin-top: 24px; font-size: 14px; color: var(--mute-on-light); }
 @media (max-width: 900px) { .prices { grid-template-columns: 1fr; max-width: 520px; } }
 
@@ -252,14 +249,6 @@ footer a:hover { color: var(--white); }
         <h2 style="font-size: clamp(44px, 6vw, 76px);">Choose your block</h2>
       </div>
       <div class="prices">
-        <article class="price offer">
-          <span class="badge">Pre-January offer</span>
-          <span class="k">First 4 weeks</span>
-          <span class="amt">£160</span>
-          <span class="per">8 sessions · £20 per session</span>
-          <ul><li>Book by 31 December 2026</li><li>Starting assessment included</li></ul>
-          <div class="book"><a class="btn solid-light" href="https://book.stripe.com/dRm5kFbnD149a6ucmsawo00" target="_blank" rel="noopener">Book 6am</a><a class="btn solid-light" href="https://book.stripe.com/bJe9AV3Vb0052E2aekawo01" target="_blank" rel="noopener">Book 9am</a></div>
-        </article>
         <article class="price">
           <span class="k">4 weeks</span>
           <span class="amt">£180</span>
@@ -275,7 +264,7 @@ footer a:hover { color: var(--white); }
           <div class="book"><a class="btn solid-dark" href="https://book.stripe.com/7sYaEZ2R7fZ3a6u9agawo04" target="_blank" rel="noopener">Book 6am</a><a class="btn solid-dark" href="https://book.stripe.com/9B6fZj63j005guS86cawo05" target="_blank" rel="noopener">Book 9am</a></div>
         </article>
       </div>
-      <p class="price-note">The pre-January offer ends 31 December 2026. Pay securely by card, Apple Pay or Google Pay. No VAT is charged. By booking you agree to the <a href="small-group-terms.html">small group terms</a>.</p>
+      <p class="price-note">Pay securely by card, Apple Pay or Google Pay. No VAT is charged. By booking you agree to the <a href="small-group-terms.html">small group terms</a>.</p>
     </div>
   </section>
 
